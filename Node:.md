@@ -25,3 +25,4 @@ In order to make a comfortable structure for every vertex we initialized some pa
 * **eq** - a method for comparing between Nodes!
 
 ### Example of Node object in our Graphical Plot
+![Nodes](https://github.com/KobiSaada/DirectedWeightedGraph-PY/blob/main/ResultsTest/myplot.png?raw=true)
